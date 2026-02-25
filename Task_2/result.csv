@@ -1,0 +1,6 @@
+filename,type,content
+report.docx,docx,Hello world
+test.txt,txt,Light weight baby!
+hello_world.xlsx,xlsx,"Empty DataFrame
+Columns: [Hello world]
+Index: []"
